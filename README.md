@@ -4,7 +4,9 @@
 
 **免费使用 · 闭源发布**　｜　[版本发布页](https://github.com/gnisss/pairdrop-go/releases)　｜　[反馈问题](https://github.com/gnisss/pairdrop-go/issues)
 
-> 新版安装包正在准备中，暂时没有可供下载的版本。已安装的用户可以继续使用，后续更新仍在原地址发布。
+**[下载 macOS 通用版 1.6.3（DMG）](https://github.com/gnisss/pairdrop-go/releases/download/v1.6.3/PairDrop-go-1.6.3-macOS-universal.dmg)**　·　[SHA-256 校验文件](https://github.com/gnisss/pairdrop-go/releases/download/v1.6.3/PairDrop-go-1.6.3-macOS-universal.dmg.sha256)
+
+支持 macOS 14 及以上版本，兼容 Apple 芯片和 Intel。打开 DMG 后，将 PairDrop go 拖入「应用程序」。应用使用本地签名，未经 Apple 公证，首次打开时系统可能提示拦截。
 
 ![设备列表和收发进度](images/01-transfer.jpg)
 
